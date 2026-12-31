@@ -1,0 +1,30 @@
+{
+  "fields": [
+    "trace_id",
+    "session_id",
+    "name",
+    "start_time_unix_nano",
+    "end_time_unix_nano",
+    "status_code",
+    "attributes.gen_ai.span.kind",
+    "attributes.gen_ai.request.model",
+    "attributes.gen_ai.usage.input_tokens",
+    "attributes.gen_ai.usage.output_tokens",
+    "attributes.gen_ai.usage.total_tokens",
+    "attributes.langfuse.trace.tags",
+    "environment",
+    "usage",
+    "reportedUsage",
+    "coverage",
+    "resource.attributes.ant.agent.env",
+    "span_count"
+  ],
+  "page": 1,
+  "limit": 20,
+  "orderBy": "start_time_unix_nano.desc",
+  "agent_product": "Codex",
+  "agent_uuid": "agent",
+  "searchType": "traceId",
+  "from": "2026-12-29T16:00:00.000Z",
+  "to": "2026-12-30T16:00:00.000Z"
+}
